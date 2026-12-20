@@ -11,7 +11,7 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 15,
+    "diff": 8,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
@@ -31,7 +31,7 @@
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "mon_duty_recruit_death_drops", 100 ] ] },
     "upgrades": { "into": "mon_duty_soldier", "half_life": 24 },
-    "hp": 131,
+    "hp": 90,
     "death_function": [ "NORMAL" ],
     "starting_ammo": { "9mm": 24 },
     "special_attacks": [
@@ -74,7 +74,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "SOUND", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_cz75"
   },
   {
     "type": "MONSTER",
@@ -88,7 +89,7 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 15,
+    "diff": 14,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
@@ -107,7 +108,7 @@
     "vision_night": 2,
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "mon_duty_officer_death_drops", 100 ] ] },
-    "hp": 151,
+    "hp": 130,
     "death_function": [ "NORMAL" ],
     "starting_ammo": { "9mm": 24 },
     "special_attacks": [
@@ -151,7 +152,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "SOUND", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_cz75"
   },
   {
     "type": "MONSTER",
@@ -165,12 +167,12 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 25,
+    "diff": 18,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
     "speed": 95,
-    "melee_skill": 7,
+    "melee_skill": 6,
     "melee_dice": 3,
     "melee_dice_sides": 5,
     "melee_damage": [ { "damage_type": "cut", "amount": 6 } ],
@@ -184,7 +186,7 @@
     "vision_night": 10,
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "mon_duty_soldier_death_drops", 100 ] ] },
-    "hp": 175,
+    "hp": 140,
     "death_function": [ "NORMAL" ],
     "special_attacks": [
       [ "GRAB", 5 ],
@@ -228,7 +230,9 @@
     ],
     "anger_triggers": [ "FRIEND_DIED", "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FIRE" ],
-    "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ]
+    "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
+    "upgrades": { "into": "mon_duty_exoskeleton", "half_life": 60 },
+    "monster_weapon": "wielded_ak47"
   },
   {
     "type": "MONSTER",
@@ -242,7 +246,7 @@
     "volume": "62500 ml",
     "weight": "83500 g",
     "material": [ "flesh" ],
-    "diff": 10,
+    "diff": 12,
     "aggression": 100,
     "morale": 100,
     "speed": 85,
@@ -259,7 +263,7 @@
     "vision_night": 8,
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "un_melee", 100 ] ] },
-    "hp": 175,
+    "hp": 140,
     "death_function": [ "NORMAL" ],
     "description": "A soldier whose interest in the zone led them to joining Duty, a faction whose primary interest is maintaning some semblance of order within the New England Exclusion Zone. This one has eschewed firearms in lieu of a riot shield and a baton, watch out!",
     "flags": [
@@ -353,7 +357,8 @@
       "PUSH_MON"
     ],
     "anger_triggers": [ "FRIEND_DIED", "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
-    "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ]
+    "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
+    "monster_weapon": "wielded_m249"
   },
   {
     "id": "mon_duty_recruit_death_drops",
@@ -522,12 +527,11 @@
     "type": "monstergroup",
     "default": "mon_null",
     "monsters": [
-      { "monster": "mon_duty_recruit", "freq": 100, "cost_multiplier": 2, "pack_size": [ 1, 3 ] },
-      { "monster": "mon_duty_officer", "freq": 15, "cost_multiplier": 5 },
-      { "monster": "mon_duty_exoskeleton", "freq": 4, "cost_multiplier": 1 },
-      { "monster": "mon_duty_exoskeleton", "freq": 5, "cost_multiplier": 1, "starts": 75 },
-      { "monster": "mon_duty_recruit", "freq": 50, "cost_multiplier": 10, "pack_size": [ 2, 4 ] },
-      { "monster": "mon_duty_m", "freq": 50, "cost_multiplier": 5, "pack_size": [ 1, 3 ] }
+      { "monster": "mon_duty_recruit", "freq": 100, "cost_multiplier": 2, "pack_size": [ 1, 3 ], "starts": "7 days" },
+      { "monster": "mon_duty_officer", "freq": 15, "cost_multiplier": 5, "starts": "20 days" },
+      { "monster": "mon_duty_exoskeleton", "freq": 9, "cost_multiplier": 1, "starts": "60 days" },
+      { "monster": "mon_duty_recruit", "freq": 50, "cost_multiplier": 10, "pack_size": [ 2, 4 ], "starts": "15 days" },
+      { "monster": "mon_duty_m", "freq": 50, "cost_multiplier": 5, "pack_size": [ 1, 3 ], "starts": "20 days" }
     ]
   }
 ]

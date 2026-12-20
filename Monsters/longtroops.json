@@ -74,7 +74,8 @@
     ],
     "anger_triggers": [ "FRIEND_DIED", "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FIRE" ],
-    "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ]
+    "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
+    "monster_weapon": "wielded_sig552"
   },
   {
     "type": "MONSTER",
@@ -149,7 +150,8 @@
     ],
     "anger_triggers": [ "FRIEND_DIED", "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FIRE" ],
-    "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ]
+    "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
+    "monster_weapon": "wielded_ar15"
   },
   {
     "type": "MONSTER",
@@ -225,7 +227,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "SOUND", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_mossberg_500"
   },
   {
     "type": "MONSTER",
@@ -239,7 +242,7 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 20,
+    "diff": 7,
     "aggression": 75,
     "morale": 100,
     "regen_morale": true,
@@ -248,7 +251,7 @@
     "melee_dice": 1,
     "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 1 } ],
-    "dodge": 3,
+    "dodge": 2,
     "armor_bash": 3,
     "armor_cut": 3,
     "armor_stab": 3,
@@ -258,7 +261,7 @@
     "vision_night": 8,
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "scav_range_one", 100 ] ] },
-    "hp": 85,
+    "hp": 75,
     "death_function": [ "NORMAL" ],
     "special_attacks": [
       {
@@ -302,7 +305,9 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "upgrades": { "into": "mon_scav_range_two", "half_life": 35 },
+    "monster_weapon": "wielded_crossbow_bolt_makeshift"
   },
   {
     "type": "MONSTER",
@@ -316,16 +321,16 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 20,
+    "diff": 6,
     "aggression": 90,
     "morale": 100,
     "regen_morale": true,
-    "speed": 85,
-    "melee_skill": 4,
+    "speed": 90,
+    "melee_skill": 3,
     "melee_dice": 2,
     "melee_dice_sides": 5,
     "melee_damage": [ { "damage_type": "cut", "amount": 1 } ],
-    "dodge": 3,
+    "dodge": 2,
     "armor_bash": 3,
     "armor_cut": 3,
     "armor_stab": 3,
@@ -336,7 +341,7 @@
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "dd_bow_bandit", 100 ] ] },
     "upgrades": { "into": "mon_bandit_bow_elite", "half_life": 30 },
-    "hp": 100,
+    "hp": 75,
     "death_function": [ "NORMAL" ],
     "special_attacks": [
       {
@@ -380,7 +385,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_shortbow"
   },
   {
     "type": "MONSTER",
@@ -394,16 +400,16 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 20,
+    "diff": 14,
     "aggression": 90,
     "morale": 100,
     "regen_morale": true,
-    "speed": 85,
+    "speed": 95,
     "melee_skill": 4,
     "melee_dice": 2,
     "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 1 } ],
-    "dodge": 5,
+    "dodge": 4,
     "armor_bash": 3,
     "armor_cut": 5,
     "armor_stab": 7,
@@ -413,7 +419,7 @@
     "vision_night": 15,
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "dd_bow_bandit", 100 ] ] },
-    "hp": 151,
+    "hp": 120,
     "death_function": [ "NORMAL" ],
     "special_attacks": [
       {
@@ -458,7 +464,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_compbow"
   },
   {
     "type": "MONSTER",
@@ -472,7 +479,7 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 15,
+    "diff": 5,
     "aggression": 100,
     "morale": 70,
     "regen_morale": true,
@@ -491,7 +498,7 @@
     "vision_night": 15,
     "death_drops": { "subtype": "collection", "groups": [ [ "dd_mallninjalite", 100 ] ] },
     "upgrades": { "into": "mon_mallninja_pro", "half_life": 30 },
-    "hp": 100,
+    "hp": 75,
     "death_function": [ "NORMAL" ],
     "starting_ammo": { "9mm": 30 },
     "special_attacks": [
@@ -535,7 +542,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "SOUND", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_glock_19"
   },
   {
     "type": "MONSTER",
@@ -549,7 +557,7 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 15,
+    "diff": 14,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
@@ -567,7 +575,7 @@
     "vision_day": 60,
     "vision_night": 45,
     "death_drops": { "subtype": "collection", "groups": [ [ "dd_mallninjapro", 100 ] ] },
-    "hp": 151,
+    "hp": 120,
     "death_function": [ "NORMAL" ],
     "special_attacks": [
       {
@@ -611,7 +619,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "SOUND", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_ar15"
   },
   {
     "type": "MONSTER",
@@ -625,12 +634,12 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 20,
+    "diff": 12,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
     "speed": 85,
-    "melee_skill": 1,
+    "melee_skill": 2,
     "melee_dice": 1,
     "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 1 } ],
@@ -643,7 +652,7 @@
     "vision_day": 55,
     "vision_night": 8,
     "death_drops": { "subtype": "collection", "groups": [ [ "bandit_gunner", 100 ] ] },
-    "hp": 100,
+    "hp": 95,
     "death_function": [ "NORMAL" ],
     "special_attacks": [
       {
@@ -688,7 +697,9 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "upgrades": { "into": "mon_bandit_rifle", "half_life": 35 },
+    "monster_weapon": "wielded_savage_111f"
   },
   {
     "type": "MONSTER",
@@ -702,7 +713,7 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 20,
+    "diff": 14,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
@@ -711,7 +722,7 @@
     "melee_dice": 2,
     "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 1 } ],
-    "dodge": 3,
+    "dodge": 2,
     "armor_bash": 5,
     "armor_cut": 3,
     "armor_stab": 7,
@@ -720,7 +731,7 @@
     "vision_day": 60,
     "vision_night": 8,
     "death_drops": { "subtype": "collection", "groups": [ [ "bandit_levergunner", 100 ] ] },
-    "hp": 151,
+    "hp": 115,
     "death_function": [ "NORMAL" ],
     "special_attacks": [
       {
@@ -764,6 +775,24 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "upgrades": { "into": "mon_bandit_rifle", "half_life": 35 },
+    "monster_weapon": "wielded_henry_big_boy"
+  },
+  {
+    "type": "MONSTER",
+    "id": "mon_scav_range_two",
+    "copy-from": "mon_scav_range_one",
+    "looks_like": "mon_scav_range_one",
+    "name": { "str": "Veteran Ranged Scavenger" },
+    "diff": 14,
+    "hp": 110,
+    "speed": 95,
+    "melee_skill": 4,
+    "dodge": 4,
+    "armor_bash": 5,
+    "armor_cut": 5,
+    "armor_bullet": 7,
+    "upgrades": false
   }
 ]

@@ -6,9 +6,9 @@
     "monsters": [
       { "monster": "mon_toxic_one_m", "freq": 8, "cost_multiplier": 3 },
       { "monster": "mon_toxic_one_m", "freq": 6, "cost_multiplier": 4 },
-      { "monster": "mon_toxic_one_g", "freq": 5, "cost_multiplier": 5 },
-      { "monster": "mon_toxic_one_m", "freq": 10, "cost_multiplier": 6, "pack_size": [ 1, 4 ] },
-      { "monster": "mon_toxic_three", "freq": 1, "cost_multiplier": 25, "starts": 63 }
+      { "monster": "mon_toxic_one_g", "freq": 5, "cost_multiplier": 5, "starts": "4 days" },
+      { "monster": "mon_toxic_one_m", "freq": 10, "cost_multiplier": 6, "pack_size": [ 1, 4 ], "starts": "15 days" },
+      { "monster": "mon_toxic_three", "freq": 1, "cost_multiplier": 25, "starts": "60 days" }
     ]
   },
   {
@@ -16,11 +16,11 @@
     "name": "GROUP_TOXIC_SCAV_B",
     "default": "mon_toxic_one_m",
     "monsters": [
-      { "monster": "mon_toxic_one_m", "freq": 8, "cost_multiplier": 3, "pack_size": [ 2, 5 ] },
+      { "monster": "mon_toxic_one_m", "freq": 8, "cost_multiplier": 3, "pack_size": [ 2, 5 ], "starts": "15 days" },
       { "monster": "mon_toxic_one_m", "freq": 6, "cost_multiplier": 4 },
-      { "monster": "mon_toxic_one_g", "freq": 5, "cost_multiplier": 5, "pack_size": [ 1, 5 ] },
-      { "monster": "mon_toxic_one_m", "freq": 10, "cost_multiplier": 6, "pack_size": [ 1, 4 ] },
-      { "monster": "mon_toxic_three", "freq": 1, "cost_multiplier": 25, "starts": 71 }
+      { "monster": "mon_toxic_one_g", "freq": 5, "cost_multiplier": 5, "pack_size": [ 1, 5 ], "starts": "15 days" },
+      { "monster": "mon_toxic_one_m", "freq": 10, "cost_multiplier": 6, "pack_size": [ 1, 4 ], "starts": "15 days" },
+      { "monster": "mon_toxic_three", "freq": 1, "cost_multiplier": 25, "starts": "60 days" }
     ]
   }
 ]

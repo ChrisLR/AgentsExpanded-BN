@@ -1,0 +1,166 @@
+[
+  {
+    "type": "item_group",
+    "id": "wielded_pipe_shotgun",
+    "subtype": "collection",
+    "entries": [ { "item": "pipe_shotgun", "damage": [ 1, 3 ], "charges": 1, "ammo-item": "shot_scrap", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_winchester_1887",
+    "subtype": "collection",
+    "entries": [
+      { "item": "winchester_1887", "damage": [ 1, 3 ], "charges": [ 1, 6 ], "ammo-item": "shot_00", "dirt": [ 1500, 7050 ] }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_rifle_22",
+    "subtype": "collection",
+    "entries": [ { "item": "rifle_22", "damage": [ 1, 3 ], "charges": 1, "ammo-item": "22_lr", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_crossbow_bolt_metal",
+    "subtype": "collection",
+    "entries": [ { "item": "crossbow", "damage": [ 1, 3 ], "charges": 1, "ammo-item": "bolt_metal" } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_uzi",
+    "subtype": "collection",
+    "entries": [ { "item": "uzi", "damage": [ 1, 3 ], "charges": [ 1, 32 ], "ammo-item": "9mm", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_sw_22",
+    "subtype": "collection",
+    "entries": [ { "item": "sw_22", "damage": [ 1, 3 ], "charges": [ 1, 10 ], "ammo-item": "22_lr", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_smg_9mm",
+    "subtype": "collection",
+    "entries": [ { "item": "smg_9mm", "damage": [ 1, 3 ], "charges": [ 1, 20 ], "ammo-item": "9mm", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_cz75",
+    "subtype": "collection",
+    "entries": [ { "item": "cz75", "damage": [ 1, 3 ], "charges": [ 1, 12 ], "ammo-item": "9mm", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_ak47",
+    "subtype": "collection",
+    "entries": [ { "item": "ak47", "damage": [ 1, 3 ], "charges": [ 1, 30 ], "ammo-item": "762_m43", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_m249",
+    "subtype": "collection",
+    "entries": [ { "item": "m249", "damage": [ 1, 3 ], "charges": [ 1, 200 ], "ammo-item": "223", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_glock_19",
+    "subtype": "collection",
+    "entries": [ { "item": "glock_19", "damage": [ 1, 3 ], "charges": [ 1, 15 ], "ammo-item": "9mm", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_remington_700",
+    "subtype": "collection",
+    "entries": [ { "item": "remington_700", "damage": [ 1, 3 ], "charges": [ 1, 4 ], "ammo-item": "3006", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_savage_111f",
+    "subtype": "collection",
+    "entries": [ { "item": "savage_111f", "damage": [ 1, 3 ], "charges": [ 1, 3 ], "ammo-item": "308", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_hk_g36",
+    "subtype": "collection",
+    "entries": [ { "item": "hk_g36", "damage": [ 1, 3 ], "charges": [ 1, 30 ], "ammo-item": "223", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_rifle_flintlock",
+    "subtype": "collection",
+    "entries": [
+      { "item": "rifle_flintlock", "damage": [ 1, 3 ], "charges": 1, "ammo-item": "flintlock_ammo", "dirt": [ 1500, 7050 ] }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_sig552",
+    "subtype": "collection",
+    "entries": [ { "item": "sig552", "damage": [ 1, 3 ], "charges": [ 1, 30 ], "ammo-item": "223", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_ar15",
+    "subtype": "collection",
+    "entries": [ { "item": "ar15", "damage": [ 1, 3 ], "charges": [ 1, 30 ], "ammo-item": "223", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_mossberg_500",
+    "subtype": "collection",
+    "entries": [ { "item": "mossberg_500", "damage": [ 1, 3 ], "charges": [ 1, 6 ], "ammo-item": "shot_00", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_crossbow_bolt_makeshift",
+    "subtype": "collection",
+    "entries": [ { "item": "crossbow", "damage": [ 1, 3 ], "charges": 1, "ammo-item": "bolt_makeshift" } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_shortbow",
+    "subtype": "collection",
+    "entries": [ { "item": "shortbow", "damage": [ 1, 3 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_compbow",
+    "subtype": "collection",
+    "entries": [ { "item": "compbow", "damage": [ 1, 3 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_henry_big_boy",
+    "subtype": "collection",
+    "entries": [ { "item": "henry_big_boy", "damage": [ 1, 3 ], "charges": [ 1, 10 ], "ammo-item": "44fmj", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_m1911",
+    "subtype": "collection",
+    "entries": [ { "item": "m1911", "damage": [ 1, 3 ], "charges": [ 1, 7 ], "ammo-item": "45_acp", "dirt": [ 1500, 7050 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_model_10_revolver",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "model_10_revolver",
+        "damage": [ 1, 3 ],
+        "charges": [ 1, 6 ],
+        "ammo-item": "38_special",
+        "dirt": [ 1500, 7050 ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "wielded_tazer",
+    "subtype": "collection",
+    "magazine": 100,
+    "ammo": 60,
+    "entries": [ { "item": "tazer", "damage": [ 1, 3 ] } ]
+  }
+]

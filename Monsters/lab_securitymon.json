@@ -116,7 +116,8 @@
     ],
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_glock_19"
   },
   {
     "type": "MONSTER",
@@ -237,6 +238,7 @@
     ],
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_uzi"
   }
 ]

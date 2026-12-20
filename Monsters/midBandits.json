@@ -11,14 +11,14 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 15,
+    "diff": 5,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
     "speed": 95,
-    "melee_skill": 4,
+    "melee_skill": 3,
     "melee_dice": 2,
-    "melee_dice_sides": 7,
+    "melee_dice_sides": 5,
     "melee_damage": [ { "damage_type": "cut", "amount": 2 } ],
     "dodge": 1,
     "armor_bash": 1,
@@ -30,7 +30,7 @@
     "vision_night": 8,
     "death_drops": { "subtype": "collection", "groups": [ [ "bandit_glock", 100 ] ] },
     "upgrades": { "into": "mon_bandit_m1911", "half_life": 21 },
-    "hp": 100,
+    "hp": 75,
     "death_function": [ "NORMAL" ],
     "starting_ammo": { "9mm": 32 },
     "special_attacks": [
@@ -74,7 +74,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "SOUND", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_glock_19"
   },
   {
     "type": "MONSTER",
@@ -88,16 +89,16 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 15,
+    "diff": 9,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
     "speed": 95,
-    "melee_skill": 3,
+    "melee_skill": 4,
     "melee_dice": 2,
     "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 1 } ],
-    "dodge": 1,
+    "dodge": 2,
     "armor_bash": 3,
     "armor_cut": 3,
     "armor_stab": 3,
@@ -108,7 +109,7 @@
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "bandit_highway", 100 ] ] },
     "upgrades": { "into": "mon_bandit_smg", "half_life": 28 },
-    "hp": 151,
+    "hp": 95,
     "death_function": [ "NORMAL" ],
     "starting_ammo": { "45_acp": 24 },
     "special_attacks": [
@@ -152,7 +153,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "SOUND", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_m1911"
   },
   {
     "type": "MONSTER",
@@ -166,14 +168,14 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 20,
+    "diff": 15,
     "aggression": 100,
     "morale": 100,
     "regen_morale": true,
     "speed": 100,
     "melee_skill": 5,
-    "melee_dice": 1,
-    "melee_dice_sides": 8,
+    "melee_dice": 2,
+    "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 2 } ],
     "dodge": 3,
     "armor_bash": 5,
@@ -186,7 +188,7 @@
     "path_settings": { "max_dist": 10, "allow_open_doors": true, "allow_climb_stairs": true },
     "death_drops": { "subtype": "collection", "groups": [ [ "bandit_smg", 100 ] ] },
     "upgrades": { "into": "mon_bandit_alpha", "half_life": 30 },
-    "hp": 100,
+    "hp": 120,
     "death_function": [ "NORMAL" ],
     "special_attacks": [
       {
@@ -229,7 +231,8 @@
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "PLAYER_CLOSE" ],
     "fear_triggers": [ "FRIEND_DIED", "SOUND", "FIRE" ],
     "placate_triggers": [ "PLAYER_WEAK", "SOUND", "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_uzi"
   },
   {
     "type": "MONSTER",
@@ -300,7 +303,8 @@
     "anger_triggers": [ "HURT", "PLAYER_CLOSE", "PLAYER_WEAK" ],
     "fear_triggers": [ "FRIEND_DIED" ],
     "placate_triggers": [ "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "monster_weapon": "wielded_model_10_revolver"
   },
   {
     "id": "mon_bandit_walker",
