@@ -5,7 +5,7 @@
     "id": "bandit_looter",
     "entries": [
       { "group": "default_zombie_death_drops", "damage": [ 0, 4 ] },
-      { "group": "bandit_looter_drops", "damage": [ 0, 4 ], "prob": 37 }
+      { "group": "bandit_looter_drops", "damage": [ 0, 4 ] }
     ]
   },
   {
@@ -15,7 +15,7 @@
     "entries": [
       { "group": "mon_bandit45_clothes", "damage": [ 0, 4 ], "prob": 75 },
       { "group": "bags", "damage": [ 0, 3 ], "prob": 20 },
-      { "group": "bandit_scrapper_drops", "damage": [ 0, 4 ], "prob": 37 }
+      { "group": "bandit_scrapper_drops", "damage": [ 0, 4 ] }
     ]
   },
   {
@@ -25,7 +25,7 @@
     "entries": [
       { "group": "mon_zombie_soldier_death_drops", "damage": [ 0, 4 ], "prob": 80 },
       { "group": "bags", "damage": [ 0, 3 ], "prob": 20 },
-      { "group": "bandit_psycho_melee", "damage": [ 0, 3 ], "prob": 37 }
+      { "group": "bandit_psycho_melee", "damage": [ 0, 3 ] }
     ]
   },
   {

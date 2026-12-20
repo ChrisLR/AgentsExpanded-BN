@@ -11,11 +11,11 @@
     "volume": "62500 ml",
     "weight": "81500 g",
     "material": [ "flesh" ],
-    "diff": 10,
+    "diff": 4,
     "aggression": 100,
     "morale": 100,
-    "speed": 110,
-    "melee_skill": 4,
+    "speed": 100,
+    "melee_skill": 3,
     "melee_dice": 2,
     "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 2 } ],
@@ -27,7 +27,7 @@
     "vision_day": 40,
     "vision_night": 8,
     "death_drops": { "subtype": "collection", "groups": [ [ "cultist_one", 100 ] ] },
-    "hp": 100,
+    "hp": 80,
     "death_function": [ "NORMAL" ],
     "description": "Covered in ragtag armor, the look in this one's eyes denotes devotion, a rare but dangerous feeling in the exclusion zone.",
     "flags": [
@@ -45,7 +45,8 @@
     ],
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "FRIEND_DIED" ],
     "placate_triggers": [ "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "upgrades": { "into": "mon_cultist_two", "half_life": 28 }
   },
   {
     "type": "MONSTER",
@@ -62,8 +63,8 @@
     "diff": 10,
     "aggression": 100,
     "morale": 100,
-    "speed": 85,
-    "melee_skill": 6,
+    "speed": 100,
+    "melee_skill": 5,
     "melee_dice": 3,
     "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 2 } ],
@@ -75,7 +76,7 @@
     "vision_day": 40,
     "vision_night": 8,
     "death_drops": { "subtype": "collection", "groups": [ [ "cultist_two", 100 ] ] },
-    "hp": 131,
+    "hp": 120,
     "death_function": [ "NORMAL" ],
     "description": "Covered in scrapped-together armor, the look in this one's eyes denotes devotion, a rare but dangerous feeling in the exclusion zone.",
     "flags": [
@@ -93,7 +94,8 @@
     ],
     "anger_triggers": [ "HURT", "FRIEND_ATTACKED", "FRIEND_DIED" ],
     "placate_triggers": [ "MEAT" ],
-    "categories": [ "CLASSIC" ]
+    "categories": [ "CLASSIC" ],
+    "upgrades": { "into": "mon_cultist_three", "half_life": 45 }
   },
   {
     "type": "MONSTER",
@@ -107,11 +109,11 @@
     "volume": "62500 ml",
     "weight": "85500 g",
     "material": [ "flesh" ],
-    "diff": 10,
+    "diff": 20,
     "aggression": 100,
     "morale": 100,
     "speed": 115,
-    "melee_skill": 9,
+    "melee_skill": 8,
     "melee_dice": 4,
     "melee_dice_sides": 6,
     "melee_damage": [ { "damage_type": "cut", "amount": 8 } ],
@@ -123,7 +125,7 @@
     "vision_day": 75,
     "vision_night": 45,
     "death_drops": { "subtype": "collection", "groups": [ [ "cultist_three", 100 ] ] },
-    "hp": 201,
+    "hp": 180,
     "death_function": [ "NORMAL" ],
     "description": "Covered in a purpose built robe of war, the look in this one's eyes denotes devotion, a rare but dangerous feeling in the exclusion zone.",
     "flags": [

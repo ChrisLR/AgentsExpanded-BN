@@ -8,8 +8,8 @@
     "monsters": [
       { "monster": "mon_farmer", "freq": 8, "cost_multiplier": 0 },
       { "monster": "mon_farmer", "freq": 6, "cost_multiplier": 0 },
-      { "monster": "mon_fbi_op", "freq": 3, "cost_multiplier": 0 },
-      { "monster": "mon_fbi_op", "freq": 3, "cost_multiplier": 0 },
+      { "monster": "mon_fbi_op", "freq": 3, "cost_multiplier": 0, "starts": "30 days" },
+      { "monster": "mon_fbi_op", "freq": 3, "cost_multiplier": 0, "starts": "30 days" },
       { "monster": "mon_redneck_shotgun", "freq": 10, "cost_multiplier": 0 },
       { "monster": "mon_redneck_shotgun", "freq": 5, "cost_multiplier": 0 }
     ]
@@ -40,7 +40,7 @@
       { "monster": "mon_farmer", "freq": 3, "cost_multiplier": 0 },
       { "monster": "mon_redneck_shotgun", "freq": 2, "cost_multiplier": 0 },
       { "monster": "mon_farmer", "freq": 3, "cost_multiplier": 0 },
-      { "monster": "mon_fbi_op", "freq": 3, "cost_multiplier": 0 },
+      { "monster": "mon_fbi_op", "freq": 3, "cost_multiplier": 0, "starts": "30 days" },
       { "monster": "mon_redneck_shotgun", "freq": 6, "cost_multiplier": 0 }
     ]
   },
@@ -63,7 +63,3 @@
     ]
   }
 ]
-
-
-
-
